@@ -1,0 +1,4 @@
+.DS_Store
+.superpowers/
+*.d.ts
+jsconfig.json
