@@ -1,4 +1,4 @@
-> This is a fork of VladTemp27's Orca layout. See [NOTICE](orca/NOTICE) and [third-party notices](orca/THIRD_PARTY.md).
+> This is a fork of [VladTemp27's Orca layout](https://github.com/VladTemp27/herdr-orca). See [NOTICE](orca/NOTICE) and [third-party notices](orca/THIRD_PARTY.md).
 
 # Herdr mods
 
