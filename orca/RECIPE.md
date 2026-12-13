@@ -1,7 +1,6 @@
 # Orca with child menus
 
 Orca puts spaces and their agents in a left sidebar, tabs above the terminal, and tools in a bottom bar.
-The **New child** button opens an agent picker.
 Sidebar right-click menus show installed agents directly under **New child**.
 Each choice starts a terminal with the clicked terminal as its parent.
 
@@ -15,7 +14,8 @@ Spaces and inline agents fill the remaining area above a 69-pixel footer.
 The optional separate Agents panel starts hidden.
 
 The tab row is 42 pixels high.
-It includes a 124-pixel **New child** block, window actions, and a panel toggle.
+It includes window actions and a panel toggle.
+Child creation stays in sidebar right-click menus, not in the tab row.
 Terminal panes have 8-pixel gaps, rounded corners, and an accent-colored focus border.
 The right Files or Changes panel starts hidden and opens at 368 pixels wide.
 
@@ -62,7 +62,6 @@ This version does not change status detection or the order of agents.
 
 `layouts/orca.json` defines `sidebar`, `work`, `tabs-row`, `work-body`, and `status-row`.
 Its terminal context menu remains `my-menu`.
-The top-bar Child block uses `my-new-menu` with `view: "child-button"`.
 Sidebar context menus use the same mod with `view: "context-menu"`.
 
 `my-new-menu/child.js` resolves live parents and launches children.

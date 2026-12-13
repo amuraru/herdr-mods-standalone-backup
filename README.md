@@ -4,7 +4,7 @@ Personal Herdr Desktop layouts and mods.
 
 ## Orca
 
-[Orca](orca/RECIPE.md) includes a top-bar **New child** button and child-agent choices in sidebar right-click menus.
+[Orca](orca/RECIPE.md) adds child-agent choices to sidebar right-click menus.
 Right-click an agent, child, space, or worktree row to create a child.
 The clicked terminal becomes its parent.
 

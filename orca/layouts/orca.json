@@ -102,19 +102,6 @@
                   "window_drag": true
                 },
                 {
-                  "id": "new-child",
-                  "type": "block",
-                  "size": {
-                    "px": 124
-                  },
-                  "content": {
-                    "mod": "my-new-menu",
-                    "props": {
-                      "view": "child-button"
-                    }
-                  }
-                },
-                {
                   "id": "actions",
                   "type": "block",
                   "size": {
