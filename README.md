@@ -1,3 +1,5 @@
+> This is a fork of VladTemp27's Orca layout. See [NOTICE](orca/NOTICE) and [third-party notices](orca/THIRD_PARTY.md).
+
 # Herdr mods
 
 Personal Herdr Desktop layouts and mods.
@@ -19,6 +21,3 @@ Run the behavior tests with Node.js 22 or later:
 ```sh
 npm test
 ```
-
-Orca derives from VladTemp27's Orca layout.
-See [NOTICE](orca/NOTICE) and [third-party notices](orca/THIRD_PARTY.md).
